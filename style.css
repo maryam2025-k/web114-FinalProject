@@ -1,0 +1,107 @@
+/*maryam Mohebbe/12-06-2026*/
+body{
+    top:0;
+    bottom:0;
+    right:0;
+    left:0;
+    background-color: #F7F2EB;
+    font-family:Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+nav{
+    display:flex;
+    background-color: #123F36;
+    padding: 0.5rem;
+}
+#container{
+    padding:1rem;
+    background-color:#ebe1cf;
+    height:750px;
+    width:750px;
+    margin:5rem 15rem 5rem 15rem;
+    border-radius: 10px;
+    box-shadow: 1px 5px  5px 1px #8c8a86;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.quiz-image{
+     width:400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius:5px;
+    border: solid 2px #424140;
+}
+#image-container{
+    position:relative;
+    width:400px;
+    height: 400px;
+}
+#start-button{
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    background-color:#3d7663;
+    padding:1rem;
+    border-radius: 5px;
+    border:none;
+    color:#ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    margin:10px;
+    font-size: 20px;
+}
+
+h1{
+    color:#ffffff;
+    margin-left: 1rem;
+    font-size: 30px;
+}
+.answer-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+.quiz-button{
+     padding:15px;
+     background-color:#123F36;
+     color:#ffffff;
+     border-radius: 5px;
+     font-size: 16px;
+}
+h2{
+    color:#123F36;
+    font-size: 30px;
+    font-weight: bold;
+    font-style: georgia serif;
+}
+small{
+    font-style: serif;
+    color:blue;
+    
+}
+#counter{
+    margin-bottom: 12px;
+}
+#next-button{
+    background-color:#3d7663;
+    padding:10px;
+    border-radius: 5px;
+    border:none;
+    color:#ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    margin:10px;
+    font-size: 20px;
+}
+
+#next-button:hover, #start-button:hover{
+    background-color: #c4c5a2;
+}
+
